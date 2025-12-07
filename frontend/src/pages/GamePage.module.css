@@ -1,0 +1,183 @@
+.container {
+  min-height: 100vh;
+  background: var(--bg-app);
+}
+
+.content {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.loading,
+.waiting {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  gap: 1rem;
+  color: var(--text-secondary);
+}
+
+.waitingIcon {
+  color: var(--color-neon-blue);
+  animation: radarScan 3s linear infinite;
+}
+
+.loading h2,
+.waiting h2 {
+  font-size: 2rem;
+  color: var(--text-primary);
+}
+
+.waiting p {
+  font-size: 1.125rem;
+}
+
+.gameOver {
+  background: linear-gradient(135deg, rgba(0, 240, 255, 0.1), rgba(57, 255, 20, 0.1));
+  border: 2px solid var(--color-neon-blue);
+  padding: 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.gameOver h2 {
+  font-size: 2.5rem;
+  color: var(--color-neon-green);
+  text-shadow: 0 0 20px var(--color-neon-green);
+}
+
+.gameOver svg {
+  color: var(--color-neon-green);
+}
+
+.gameInfo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.turnIndicator {
+  background: var(--bg-panel);
+  border: 2px solid var(--color-neon-blue);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-neon-blue);
+  text-shadow: 0 0 10px var(--color-neon-blue);
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+  animation: glow 2s ease-in-out infinite;
+}
+
+.boards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 2rem;
+}
+
+.boardSection {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-color);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.boardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.boardHeader h3 {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+}
+
+.playerInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--color-neon-blue);
+  color: var(--bg-app);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.125rem;
+  box-shadow: 0 0 15px var(--color-neon-blue);
+}
+
+.stats {
+  display: flex;
+  gap: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.stat span:first-child {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.statValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-neon-blue);
+}
+
+.moveLog {
+  background: rgba(0, 240, 255, 0.1);
+  border: 1px solid var(--color-neon-blue);
+  padding: 1rem;
+  text-align: center;
+}
+
+.moveLog h4 {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.moveLog p {
+  font-size: 1rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+@media (max-width: 1200px) {
+  .boards {
+    grid-template-columns: 1fr;
+  }
+  
+  .content {
+    padding: 1rem;
+  }
+}

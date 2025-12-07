@@ -1,0 +1,180 @@
+.container {
+  min-height: 100vh;
+  background: var(--bg-app);
+}
+
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.tab {
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+}
+
+.tab:hover {
+  color: var(--text-primary);
+}
+
+.activeTab {
+  color: var(--color-neon-blue);
+  border-bottom-color: var(--color-neon-blue);
+}
+
+.section {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-color);
+  padding: 2rem;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.sectionHeader h2 {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+}
+
+.createButton {
+  background: var(--color-neon-blue);
+  color: var(--bg-app);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+  transition: all 0.2s ease;
+}
+
+.createButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px var(--color-neon-blue);
+}
+
+.createForm {
+  background: rgba(0, 240, 255, 0.05);
+  border: 1px solid var(--color-neon-blue);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.createForm input {
+  flex: 1;
+  min-width: 200px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.createForm input:focus {
+  outline: none;
+  border-color: var(--color-neon-blue);
+}
+
+.createForm button {
+  background: var(--color-neon-blue);
+  color: var(--bg-app);
+  border: none;
+  padding: 0.75rem 2rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+
+.error {
+  width: 100%;
+  color: var(--color-neon-red);
+  font-size: 0.875rem;
+}
+
+.table {
+  display: flex;
+  flex-direction: column;
+}
+
+.tableHeader {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  background: rgba(0, 240, 255, 0.1);
+  border-bottom: 1px solid var(--color-neon-blue);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  transition: background 0.2s ease;
+}
+
+.tableRow:hover {
+  background: rgba(0, 240, 255, 0.05);
+}
+
+.deleteButton {
+  background: transparent;
+  border: 1px solid var(--color-neon-red);
+  color: var(--color-neon-red);
+  padding: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.deleteButton:hover {
+  background: var(--color-neon-red);
+  color: var(--bg-app);
+  box-shadow: 0 0 10px var(--color-neon-red);
+}
+
+@media (max-width: 768px) {
+  .content {
+    padding: 1rem;
+  }
+  
+  .tableHeader,
+  .tableRow {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+  
+  .tabs {
+    flex-direction: column;
+  }
+}

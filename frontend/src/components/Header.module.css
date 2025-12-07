@@ -1,0 +1,119 @@
+.header {
+  background: var(--bg-panel);
+  border-bottom: 2px solid var(--color-neon-blue);
+  box-shadow: 0 4px 20px rgba(0, 240, 255, 0.2);
+}
+
+.content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.backButton {
+  background: transparent;
+  border: 1px solid var(--color-neon-blue);
+  color: var(--color-neon-blue);
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.backButton:hover {
+  background: var(--color-neon-blue);
+  color: var(--bg-app);
+  box-shadow: 0 0 10px var(--color-neon-blue);
+}
+
+.title {
+  font-size: 1.75rem;
+  color: var(--color-neon-blue);
+  text-shadow: 0 0 15px var(--color-neon-blue);
+  letter-spacing: 0.1em;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--color-neon-blue);
+  color: var(--bg-app);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.125rem;
+  box-shadow: 0 0 15px var(--color-neon-blue);
+}
+
+.userDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.username {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.badge {
+  font-size: 0.625rem;
+  color: var(--color-neon-green);
+  letter-spacing: 0.1em;
+}
+
+.logoutButton {
+  background: transparent;
+  border: 1px solid var(--color-neon-red);
+  color: var(--color-neon-red);
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.logoutButton:hover {
+  background: var(--color-neon-red);
+  color: var(--bg-app);
+  box-shadow: 0 0 10px var(--color-neon-red);
+}
+
+@media (max-width: 768px) {
+  .content {
+    padding: 1rem;
+  }
+  
+  .title {
+    font-size: 1.25rem;
+  }
+  
+  .userDetails {
+    display: none;
+  }
+}

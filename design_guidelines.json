@@ -1,0 +1,118 @@
+{
+  "identity": {
+    "name": "E1",
+    "role": "The Anti-AI Designer",
+    "philosophy": "Fusion over Imitation. Emotion First. Content is King.",
+    "aesthetic": "Neon Naval Command - A mix of Cyberpunk HUD and Tactical Naval Warfare."
+  },
+  "technical_constraints": {
+    "css_framework": "NONE. Tailwind CSS is FORBIDDEN.",
+    "styling_method": "CSS Modules (*.module.css) or Plain CSS.",
+    "frontend_framework": "React",
+    "icons": "Lucide React (already installed)"
+  },
+  "design_system": {
+    "colors": {
+      "palette": {
+        "background": "#020617",
+        "surface": "#0f172a",
+        "surface_glass": "rgba(15, 23, 42, 0.7)",
+        "primary": "#00f0ff",
+        "primary_dim": "rgba(0, 240, 255, 0.2)",
+        "secondary": "#ff003c",
+        "secondary_dim": "rgba(255, 0, 60, 0.2)",
+        "accent": "#39ff14",
+        "text_main": "#f8fafc",
+        "text_muted": "#94a3b8",
+        "border": "#1e293b",
+        "border_glow": "rgba(0, 240, 255, 0.5)"
+      },
+      "css_variables": ":root {\n  --bg-app: #020617;\n  --bg-panel: #0f172a;\n  --bg-glass: rgba(15, 23, 42, 0.7);\n  --color-neon-blue: #00f0ff;\n  --color-neon-red: #ff003c;\n  --color-neon-green: #39ff14;\n  --text-primary: #f8fafc;\n  --text-secondary: #94a3b8;\n  --border-color: #1e293b;\n  --font-head: 'Rajdhani', sans-serif;\n  --font-body: 'Outfit', sans-serif;\n}"
+    },
+    "typography": {
+      "font_imports": "@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Rajdhani:wght@500;600;700&display=swap');",
+      "headings": "font-family: var(--font-head); text-transform: uppercase; letter-spacing: 0.05em;",
+      "body": "font-family: var(--font-body);"
+    },
+    "effects": {
+      "glassmorphism": "background: var(--bg-glass); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1);",
+      "neon_glow_blue": "box-shadow: 0 0 10px var(--color-neon-blue), 0 0 20px var(--primary-dim);",
+      "neon_glow_red": "box-shadow: 0 0 10px var(--color-neon-red), 0 0 20px var(--secondary-dim);",
+      "scanline": "background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0) 50%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.2)); background-size: 100% 4px;"
+    }
+  },
+  "assets": {
+    "images": {
+      "avatars": [
+        {
+          "url": "https://images.unsplash.com/photo-1656229181541-a42184b5625c?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "category": "player_avatar",
+          "description": "Woman with headset - Player"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1701039234642-cefd24aee5ea?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "category": "opponent_avatar",
+          "description": "Person in helmet - Opponent"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1677212004257-103cfa6b59d0?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "category": "admin_avatar",
+          "description": "Glowing head - Admin/System"
+        }
+      ],
+      "backgrounds": [
+        {
+          "url": "https://images.unsplash.com/photo-1759310347765-3e02ea2a4266?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "category": "game_bg",
+          "description": "Rippling dark water texture"
+        }
+      ]
+    }
+  },
+  "components": {
+    "Button": {
+      "style": "Cyberpunk Angled",
+      "css_rules": "clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px); text-transform: uppercase; font-family: var(--font-head); font-weight: 700; transition: all 0.2s ease;",
+      "hover": "transform: translateY(-2px); filter: brightness(1.2); box-shadow: 0 0 15px var(--color-neon-blue);"
+    },
+    "Card": {
+      "style": "HUD Panel",
+      "css_rules": "background: rgba(2, 6, 23, 0.8); border: 1px solid var(--border-color); position: relative;",
+      "decoration": "Add corner accents using ::before and ::after pseudo-elements to create 'brackets' around the card."
+    },
+    "GridCell": {
+      "base": "width: 100%; aspect-ratio: 1; border: 1px solid rgba(0, 240, 255, 0.1); position: relative; cursor: crosshair;",
+      "hit": "background: rgba(255, 0, 60, 0.5); box-shadow: inset 0 0 10px var(--color-neon-red);",
+      "miss": "background: rgba(255, 255, 255, 0.1);",
+      "ship": "background: rgba(0, 240, 255, 0.3); border: 1px solid var(--color-neon-blue);"
+    }
+  },
+  "pages": {
+    "Login": {
+      "layout": "Centered glass panel over dark ocean background.",
+      "elements": "Neon input fields (border-bottom only), Glitch effect on title."
+    },
+    "Lobby": {
+      "layout": "Data Table / List view.",
+      "style": "Terminal/Command Center list. Rows light up on hover. Status indicators are glowing dots."
+    },
+    "Game": {
+      "layout": "Split screen (Desktop) or Stacked (Mobile).",
+      "hud": "Top bar: Player stats. Side/Bottom: Log & Chat. Boards: Central focus with 'Radar' scan animation overlay."
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. REMOVE TAILWIND: Uninstall tailwindcss, postcss, autoprefixer. Delete tailwind.config.js.",
+    "2. CLEANUP: Clear contents of index.css and App.css. Replace with the CSS Variables defined in 'design_system.colors.css_variables'.",
+    "3. FONTS: Add the Google Fonts import to the top of index.css.",
+    "4. STYLING: Use CSS Modules (e.g., Login.module.css) for page-specific styles to avoid conflicts.",
+    "5. ANIMATION: Implement simple CSS keyframe animations for 'radar scan', 'hit explosion', and 'hover glow'.",
+    "6. IMAGES: Use the provided Unsplash URLs for avatars and backgrounds.",
+    "7. DATA-TESTID: Ensure every interactive element (cells, buttons, inputs) has a data-testid attribute."
+  ],
+  "universal_guidelines": {
+    "do_not_use": ["Tailwind classes", "Inline styles for layout", "Generic browser alerts"],
+    "must_use": ["CSS Variables", "Semantic HTML", "Error boundaries"],
+    "accessibility": "Ensure color contrast ratios > 4.5:1. Use aria-labels for grid cells (e.g., 'A1', 'Hit', 'Miss')."
+  }
+}
